@@ -33,10 +33,6 @@ class Engineer {
 
 ## Projects
 
-### capiTech — IT troubleshooting assistant PoC
-
-A personal proof of concept exploring a retrieval-based assistant for IT troubleshooting. The design focuses on answering from approved knowledge, keeping updates under human review, and escalating unresolved issues. This is a learning project, not a production service.
-
 ### [t-c.io](https://github.com/Kalophain14/t-c.io)
 
 A corner of the internet. Always a work in progress.
