@@ -15,10 +15,6 @@ class Engineer {
 }
 ```
 
-> ☕ We are the ghosts in the architecture  
-> Stripping syntax to leave only signal  
-> We are noone
-
 ## Certifications
 
 - AWS Certified Cloud Practitioner
