@@ -4,7 +4,7 @@
 
 **IT & Cloud Engineering learner · AWS certified · Building practical systems**
 
-I'm building my foundations in IT support, cloud architecture and software engineering as I work towards a Cloud Engineer career. I bring a backend development background and enjoy learning by building, testing and documenting real projects.
+I'm building my foundations in IT support, cloud architecture and software engineering as I work towards a Cloud Engineer career. Through personal projects, I've built a foundation in backend development. I enjoy learning by building, testing and documenting real projects.
 
 ```java
 class Engineer {
@@ -31,7 +31,7 @@ class Engineer {
 
 ### [t-c.io](https://github.com/Kalophain14/t-c.io)
 
-A corner of the internet. Always a work in progress.
+My personal website and portfolio, where I share my work and learning journey. Always a work in progress.
 
 [![View Repo](https://img.shields.io/badge/View%20Repo-f89820?style=flat-square&logo=github&logoColor=black)](https://github.com/Kalophain14/t-c.io)
 ![Status](https://img.shields.io/badge/Status-In%20Progress-blue?style=flat-square)
