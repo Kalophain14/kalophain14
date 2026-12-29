@@ -22,7 +22,6 @@ class Engineer {
 
 ## Currently learning
 
-- **CompTIA A+** — Core 1, then Core 2
 - **AWS Solutions Architect – Associate (SAA-C03)** — building architecture knowledge alongside A+
 - **Python** — developing practical skills for automation and project work
 - **Linux and networking** — strengthening the fundamentals as I go
